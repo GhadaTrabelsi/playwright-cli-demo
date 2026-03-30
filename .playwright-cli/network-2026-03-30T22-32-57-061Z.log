@@ -1,0 +1,5 @@
+[GET] https://api.eventhub.rahulshettyacademy.com/api/auth/me => [200] OK
+[GET] https://api.eventhub.rahulshettyacademy.com/api/events/3 => [200] OK
+[GET] https://eventhub.rahulshettyacademy.com/?_rsc=yb3nl => [200] OK
+[GET] https://eventhub.rahulshettyacademy.com/events?_rsc=yb3nl => [200] OK
+[GET] https://eventhub.rahulshettyacademy.com/bookings?_rsc=yb3nl => [200] OK

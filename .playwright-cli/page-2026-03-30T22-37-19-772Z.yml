@@ -1,0 +1,156 @@
+- generic [ref=e1]:
+  - navigation [ref=e5]:
+    - generic [ref=e7]:
+      - link "EventHub" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img [ref=e10]
+        - generic [ref=e12]: EventHub
+      - generic [ref=e13]:
+        - link "Home" [ref=e14] [cursor=pointer]:
+          - /url: /
+        - link "Events" [ref=e15] [cursor=pointer]:
+          - /url: /events
+        - link "My Bookings" [ref=e16] [cursor=pointer]:
+          - /url: /bookings
+        - link "API Docs" [ref=e17] [cursor=pointer]:
+          - /url: https://api.eventhub.rahulshettyacademy.com/api/docs
+        - button "Admin" [ref=e19] [cursor=pointer]:
+          - text: Admin
+          - img [ref=e20]
+        - generic [ref=e22]:
+          - generic "rahulshetty1@gmail.com" [ref=e23]
+          - button "Logout" [ref=e24] [cursor=pointer]
+  - main [ref=e25]:
+    - generic [ref=e94]:
+      - navigation [ref=e95]:
+        - link "My Bookings" [ref=e96] [cursor=pointer]:
+          - /url: /bookings
+        - generic [ref=e97]: /
+        - generic [ref=e98]: D-T60NGQ
+      - generic [ref=e99]:
+        - generic [ref=e100]:
+          - generic [ref=e101]:
+            - generic [ref=e102]: D-T60NGQ
+            - generic [ref=e103]: confirmed
+          - heading "Dilli Diwali Mela" [level=1] [ref=e104]
+        - button "Cancel Booking" [active] [ref=e105] [cursor=pointer]
+      - generic [ref=e106]:
+        - generic [ref=e107]:
+          - heading "Event Details" [level=2] [ref=e108]
+          - generic [ref=e109]:
+            - generic [ref=e110]:
+              - generic [ref=e111]: Event
+              - generic [ref=e112]: Dilli Diwali Mela
+            - generic [ref=e113]:
+              - generic [ref=e114]: Category
+              - generic [ref=e115]: Festival
+            - generic [ref=e116]:
+              - generic [ref=e117]: Date
+              - generic [ref=e118]: Tuesday, 20 October 2026
+            - generic [ref=e119]:
+              - generic [ref=e120]: Venue
+              - generic [ref=e121]: Pragati Maidan Exhibition Grounds
+            - generic [ref=e122]:
+              - generic [ref=e123]: City
+              - generic [ref=e124]: Delhi
+        - generic [ref=e125]:
+          - heading "Customer Details" [level=2] [ref=e126]
+          - generic [ref=e127]:
+            - generic [ref=e128]:
+              - generic [ref=e129]: Name
+              - generic [ref=e130]: Rahul Shetty
+            - generic [ref=e131]:
+              - generic [ref=e132]: Email
+              - generic [ref=e133]: rahulshetty1@gmail.com
+            - generic [ref=e134]:
+              - generic [ref=e135]: Phone
+              - generic [ref=e136]: "9876543210"
+        - generic [ref=e137]:
+          - heading "Payment Summary" [level=2] [ref=e138]
+          - generic [ref=e139]:
+            - generic [ref=e140]:
+              - generic [ref=e141]: Tickets
+              - generic [ref=e142]: "1"
+            - generic [ref=e143]:
+              - generic [ref=e144]: Price per ticket
+              - generic [ref=e145]: $300
+            - generic [ref=e146]:
+              - generic [ref=e147]: Total Paid
+              - generic [ref=e148]: $300
+        - generic [ref=e149]:
+          - heading "Refund" [level=2] [ref=e150]
+          - button "Check eligibility for refund?" [ref=e151] [cursor=pointer]
+        - generic [ref=e152]:
+          - heading "Booking Information" [level=2] [ref=e153]
+          - generic [ref=e154]:
+            - generic [ref=e155]:
+              - generic [ref=e156]: Booked on
+              - generic [ref=e157]: Monday, 30 March 2026
+            - generic [ref=e158]:
+              - generic [ref=e159]: Booking ID
+              - generic [ref=e160]: "#10549"
+      - link "← Back to My Bookings" [ref=e162] [cursor=pointer]:
+        - /url: /bookings
+        - button "← Back to My Bookings" [ref=e163]
+  - contentinfo [ref=e55]:
+    - generic [ref=e56]:
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - heading "Rahul Shetty Academy" [level=3] [ref=e59]
+          - paragraph [ref=e60]: India's leading QA automation training academy — empowering engineers to build real-world testing skills.
+        - generic [ref=e61]:
+          - heading "Popular Courses" [level=3] [ref=e62]
+          - list [ref=e63]:
+            - listitem [ref=e64]:
+              - link "Selenium WebDriver with Java" [ref=e65] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+            - listitem [ref=e66]:
+              - link "Playwright with JavaScript" [ref=e67] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+            - listitem [ref=e68]:
+              - link "RestAssured API Testing" [ref=e69] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+            - listitem [ref=e70]:
+              - link "Cypress End-to-End Testing" [ref=e71] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+            - listitem [ref=e72]:
+              - link "Appium Mobile Testing" [ref=e73] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+        - generic [ref=e74]:
+          - heading "QA Job Hiring Platform" [level=3] [ref=e75]
+          - paragraph [ref=e76]: Get hired faster — take skill assessments trusted by top QA employers worldwide.
+          - link "techsmarthire.com →" [ref=e77] [cursor=pointer]:
+            - /url: https://techsmarthire.com
+        - generic [ref=e78]:
+          - heading "EventHub Practice App" [level=3] [ref=e79]
+          - list [ref=e80]:
+            - listitem [ref=e81]:
+              - link "Browse Events" [ref=e82] [cursor=pointer]:
+                - /url: /events
+            - listitem [ref=e83]:
+              - link "My Bookings" [ref=e84] [cursor=pointer]:
+                - /url: /bookings
+            - listitem [ref=e85]:
+              - link "Manage Events" [ref=e86] [cursor=pointer]:
+                - /url: /admin/events
+            - listitem [ref=e87]:
+              - link "API Documentation" [ref=e88] [cursor=pointer]:
+                - /url: https://api.eventhub.rahulshettyacademy.com/api/docs
+      - generic [ref=e89]:
+        - paragraph [ref=e90]: © 2026 Rahul Shetty Academy. All rights reserved.
+        - generic [ref=e91]:
+          - link "rahulshettyacademy.com →" [ref=e92] [cursor=pointer]:
+            - /url: https://rahulshettyacademy.com
+          - link "techsmarthire.com →" [ref=e93] [cursor=pointer]:
+            - /url: https://techsmarthire.com
+  - alert [ref=e4]
+  - dialog "Cancel this booking?" [ref=e166]:
+    - generic [ref=e167]:
+      - heading "Cancel this booking?" [level=2] [ref=e168]
+      - button "Close" [ref=e169] [cursor=pointer]:
+        - img [ref=e170]
+    - generic [ref=e172]:
+      - paragraph [ref=e173]: Cancelling D-T60NGQ will release 1 seat(s) back to the event. This cannot be undone.
+      - generic [ref=e174]:
+        - button "Cancel" [ref=e175] [cursor=pointer]
+        - button "Yes, cancel it" [ref=e176] [cursor=pointer]

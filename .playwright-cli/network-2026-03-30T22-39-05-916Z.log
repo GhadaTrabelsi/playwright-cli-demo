@@ -1,0 +1,11 @@
+[GET] https://api.eventhub.rahulshettyacademy.com/api/auth/me => [200] OK
+[GET] https://api.eventhub.rahulshettyacademy.com/api/bookings?page=1&limit=10 => [200] OK
+[GET] https://eventhub.rahulshettyacademy.com/?_rsc=zjunt => [200] OK
+[GET] https://eventhub.rahulshettyacademy.com/events?_rsc=zjunt => [200] OK
+[GET] https://eventhub.rahulshettyacademy.com/bookings/10549?_rsc=zjunt => [200] OK
+[GET] https://eventhub.rahulshettyacademy.com/bookings/10549?_rsc=x0kxv => [200] OK
+[GET] https://eventhub.rahulshettyacademy.com/bookings/10549?_rsc=x0kxv => [200] OK
+[GET] https://api.eventhub.rahulshettyacademy.com/api/bookings/10549 => [200] OK
+[DELETE] https://api.eventhub.rahulshettyacademy.com/api/bookings/10549 => [200] OK
+[GET] https://eventhub.rahulshettyacademy.com/bookings?_rsc=6isxk => [200] OK
+[GET] https://api.eventhub.rahulshettyacademy.com/api/bookings?page=1&limit=10 => [200] OK
